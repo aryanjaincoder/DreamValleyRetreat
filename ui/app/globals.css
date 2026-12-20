@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+@theme inline {
+  --font-sans: var(--font-jakarta);
+  --font-cormorant: var(--font-cormorant);
+
+  --color-brand: #384842;
+  --color-brand-dark: #1e2822;
+
+  --color-accent: #e1ae5d;
+  --color-accent-dark: #9b793b;
+
+  --color-surface: #ece7db;
+  --color-surface-light: #faf9f5;
+
+  --color-muted: #777970;
+  --color-muted-placeholder: #a3a39b;
+
+  --color-line: #d5d3c9;
+  --color-line-light: #e5e2d8;
+
+  --color-danger: #d92d20;
+  --color-danger-dark: #b42318;
+  --color-danger-light: #fdecea;
+
+  --color-success: #1f7a4d;
+  --color-success-dark: #176039;
+  --color-success-light: #e8f5ee;
+
+  --color-warning: #b7791f;
+  --color-warning-dark: #8a5a14;
+  --color-warning-light: #fdf3dc;
+
+  --color-background: #f3ede1;
+}
+
+:root {
+  --page-background: #f3ede1;
+}
+
+html,
+body {
+  min-height: 100%;
+  background-color: var(--page-background);
+}
+
+html {
+  font-family: var(--font-jakarta), sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-cormorant), serif;
+}
